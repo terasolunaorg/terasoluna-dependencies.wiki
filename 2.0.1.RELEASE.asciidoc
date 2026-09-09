@@ -1,0 +1,60 @@
+== Managed Dependency Coordinates
+
+以下の表は、TERASOLUNA Framework For Java (5.x) DependenciesのMaven依存関係管理で提供されているすべての依存関係バージョンの詳細を示しています。 +
+これらのアーティファクトのバージョンを指定せずに依存関係を宣言した場合、表に記載されているバージョンが使用されます。
+
+[cols="40s,40s,20s"]
+|===
+| GroupId | AratifactId | Version
+
+// Start - List
+
+| org.springframework.boot | spring-boot-dependencies | 3.5.9
+| org.mybatis | mybatis | 3.5.19
+| org.mybatis | mybatis-spring | 3.0.5
+| org.mapstruct | mapstruct | 1.6.3
+| org.dbunit | dbunit | 2.8.0
+| jakarta.el | jakarta.el-api | 5.0.1
+| commons-io | commons-io | 2.20.0
+| com.sun.xml.bind | jaxb-impl | 4.0.6
+| com.oracle.database.jdbc | ojdbc17 | 23.26.0.0.0
+| org.postgresql | postgresql | 42.7.8
+| net.sargue | java-time-jsptags | 2.0.2
+| com.google.guava | guava | 33.5.0-jre
+| commons-beanutils | commons-beanutils | 1.11.0
+| org.apache.commons | commons-collections4 | 4.5.0
+| com.github.librepdf | openpdf | 2.0.5
+| org.apache.poi | poi | 5.4.1
+| org.apache.poi | poi-ooxml | 5.4.1
+| org.apache.poi | poi-scratchpad | 5.4.1
+| org.bouncycastle | bcprov-jdk18on | 1.82
+| jakarta.servlet.jsp | jakarta.servlet.jsp-api | 3.1.1
+| org.passay | passay | 1.6.6
+| org.apache.pdfbox | pdfbox | 3.0.6
+| org.apache.cxf | cxf-rt-frontend-jaxws | 4.1.3
+| org.apache.cxf | cxf-rt-transports-http | 4.1.3
+| org.apache.cxf | cxf-core | 4.1.3
+| jakarta.jws | jakarta.jws-api | 3.0.0
+| io.github.bonigarcia | webdrivermanager | 6.3.2
+| com.icegreen | greenmail-spring | 2.1.7
+| com.github.springtestdbunit | spring-test-dbunit | 1.3.0
+| ch.qos.logback.db | logback-classic-db | 1.2.11.1
+| org.apache.activemq | artemis-server | 2.40.0
+| org.apache.groovy | groovy | 5.0.2
+| org.apache.groovy | groovy-ant | 5.0.2
+| org.apache.groovy | groovy-datetime | 5.0.2
+| org.apache.groovy | groovy-dateutil | 5.0.2
+| org.apache.groovy | groovy-json | 5.0.2
+| org.apache.groovy | groovy-sql | 5.0.2
+| org.apache.groovy | groovy-templates | 5.0.2
+| org.codehaus.groovy.modules.http-builder | http-builder | 0.7.1
+| ch.qos.logback.contrib | logback-mongodb-classic | 0.1.5
+| org.mongodb | mongo-java-driver | 2.14.3
+| com.github.valfirst | slf4j-test | 3.0.3
+| org.spockframework | spock-core | 2.4-M7-groovy-5.0
+| com.athaydes | spock-reports | 2.5.1-groovy-4.0
+| org.spockframework | spock-spring | 2.4-M7-groovy-5.0
+
+// Start - End
+
+|===

@@ -1,1 +1,14 @@
-Welcome to the terasoluna-dependencies wiki!
+== Managed Dependency Coordinates
+
+=== 3.0.x（Spring7ライン）
+
+* link:3.0.0.RELEASE[3.0.0.RELEASE] (TERASOLUNA Server Framework 5.11.0/TERASOLUNA Batch Framework 5.8.0)
+
+=== 2.0.x（Spring6ライン）
+
+* link:2.0.1.RELEASE[2.0.1.RELEASE] (TERASOLUNA Server Framework 5.10.1/TERASOLUNA Batch Framework 5.7.1)
+* link:2.0.0.RELEASE[2.0.0.RELEASE] (TERASOLUNA Server Framework 5.10.0/TERASOLUNA Batch Framework 5.7.0)
+
+=== 1.0.x（Spring5ライン）
+
+* link:1.0.0.RELEASE[1.0.0.RELEASE] (TERASOLUNA Server Framework 5.7.4/TERASOLUNA Batch Framework 5.4.4)
